@@ -1,1 +1,1 @@
-[Пераклад Project Zomboid](ProjectZomboidTranslations/wiki/Пераклад-Project-Zomboid)
+[Пераклад Project Zomboid](/wiki/Пераклад-Project-Zomboid)
