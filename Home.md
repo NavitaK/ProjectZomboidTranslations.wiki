@@ -1,1 +1,1 @@
-Welcome to the ProjectZomboidTranslations wiki!
+[Пераклад Project Zomboid](ProjectZomboidTranslations/wiki/Пераклад-Project-Zomboid)
