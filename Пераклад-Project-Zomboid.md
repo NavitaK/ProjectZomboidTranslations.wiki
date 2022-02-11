@@ -7,6 +7,6 @@
 
 ### Праверка пераклада ў гульне
 
-1. Скапіруйце дырэкторыю BY у наступную дырэкторыю, дзе усталяваны Project Zomboid ...\media\lua\shared\Translate. Сам Project Zomboid можа быць усталяваны ў дэрыкторыі накшталт C:\Steam\steamapps\common\ProjectZomboid.
+1. Скапіруйце дырэкторыю BY у дырэкторыю дзе усталяваны Project Zomboid ...\media\lua\shared\Translate. Сам Project Zomboid можа быць усталяваны ў дэрыкторыі накшталт C:\Steam\steamapps\common\ProjectZomboid.
 2. Запусціце гульню.
 3. У наладах выберыце пераклад Belarusian.
