@@ -1,1 +1,1 @@
-[Пераклад Project Zomboid](NavitaK/ProjectZomboidTranslations/wiki/Пераклад-Project-Zomboid)
+[Пераклад Project Zomboid](Пераклад-Project-Zomboid)
