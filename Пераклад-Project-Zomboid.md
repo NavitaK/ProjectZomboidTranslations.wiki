@@ -17,3 +17,5 @@
 
 5. Скланіруйце рэпазіторый з перакладамі<br />
     `git clone git@github.com:NavitaK/ProjectZomboidTranslations.git`
+6. Усталюйце тэкставы рэдактар. Напрыклад, [VS Code](https://code.visualstudio.com/).
+7. Адчыніце ўсю дырэкторыю з перакладамі ў тэкставым рэдактары.
